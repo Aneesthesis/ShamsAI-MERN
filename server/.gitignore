@@ -1,0 +1,36 @@
+# --- Security & Secrets ---
+# Crucial: Never commit your Cloudinary or MongoDB credentials
+.env
+.env.local
+.env.production
+.env.development
+
+# --- Dependencies ---
+# Huge folder: Always installed via 'npm install' on other machines
+node_modules/
+
+# --- Logs ---
+# Useful for debugging locally, but messy in a repo
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- OS & Editor Files ---
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# --- Runtime Files ---
+# If you ever use a local upload folder instead of Cloudinary
+server/uploads/
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# --- Debug/Temp ---
+.npm
+.eslintcache
